@@ -4,17 +4,17 @@ Hip-Hop is not a genre of music I am intimately acquainted with -and much of my 
 My research started off at the very origins of Hip-Hop. I began by reading up and watching documentaries about how the genre and its accompanying subculture developed. To focus myself on the typography and design languages of Hip-Hop, I moved on to looking at posters and invitations for some of the first block parties and DJ sets (FIGURE 9), before researching graffiti (FIGURE 10-11) and album artwork.
 
 <figure>
-  <img src="../assets/imgs/fig-09.jpg" alt="Research plates showing early Hip-Hop typography">
+  <img src="assets/imgs/fig-09.jpg" alt="Research plates showing early Hip-Hop typography">
   <figcaption>Figure 9: Research plates showing early Hip-Hop typography. Top center is the invite to DJ Kool Herc's "Back to School Jam", often regarded as the birth of Hip-Hop.</figcaption>
 </figure>
 
 <figure>
-  <img src="../assets/imgs/fig-10.jpg" alt="Research plates showing various graffiti styles">
+  <img src="assets/imgs/fig-10.jpg" alt="Research plates showing various graffiti styles">
   <figcaption>Figure 10: Research plates showing various graffiti styles.</figcaption>
 </figure>
 
 <figure>
-  <img src="../assets/imgs/fig-11.jpg" alt="Research plates showing graffiti used as a texture in music videos and installation">
+  <img src="assets/imgs/fig-11.jpg" alt="Research plates showing graffiti used as a texture in music videos and installation">
   <figcaption>Figure 11: Research plates showing graffiti in use as a texture in music videos and installation.</figcaption>
 </figure>
 
@@ -47,14 +47,14 @@ felt it would be appropriate to, in turn, represent each character by the typogr
 recognizable movement, era, or subgenre within it.
 
 <figure>
-  <img src="../assets/imgs/fig-12.jpg" alt="Research plate mapping typography styles in Hip-Hop album artwork">
+  <img src="assets/imgs/fig-12.jpg" alt="Research plate mapping typography styles in Hip-Hop album artwork">
   <figcaption>Figure 12: Research plate mapping typography styles in Hip-Hop album artwork.</figcaption>
 </figure>
 
 I was particularly drawn to the artwork of the artist MF Doom (FIGURE 13), whose comic-book aesthetic seemed to match the playful vibes of the show quite well. Similarly, the very concept of superheroes felt thematically fitting with this play. Anansi’s children are not unlike superheroes -they have identities that are focused solely around their extraordinary abilities, which they harness to save the day. As it turns out, I was not the only person on the design team who found a link to comics. Both the scenic and lighting designers also included similar imagery in their research plates.
 
 <figure>
-  <img src="../assets/imgs/fig-13.jpg" alt="Research plate showing comic book style imagery from artwork for the artist MF Doom">
+  <img src="assets/imgs/fig-13.jpg" alt="Research plate showing comic book style imagery from artwork for the artist MF Doom">
   <figcaption>Figure 13: Research plate showing comic book style imagery from artwork for the artist MF Doom.</figcaption>
 </figure>
 
@@ -63,22 +63,22 @@ This superhero / comic book connection cropped up multiple more times in my rese
 environment that the characters inhabit, which felt connected to the way the captions would be integrated into the scenic design in our production.
 
 <figure>
-  <img src="../assets/imgs/fig-14a.jpg" alt="Still from the Eminem and Kid Cudi lyric video, part 1">
-  <img src="../assets/imgs/fig-14b.jpg" alt="Still from the Eminem and Kid Cudi lyric video, part 2">
+  <img src="assets/imgs/fig-14a.jpg" alt="Still from the Eminem and Kid Cudi lyric video, part 1">
+  <img src="assets/imgs/fig-14b.jpg" alt="Still from the Eminem and Kid Cudi lyric video, part 2">
   <figcaption>Figure 14: Stills from the lyric video for Eminem and Kid Cudi's Adventures of Moon Man and Slim Shady</figcaption>
 </figure>
 
 <figure>
-  <img src="../assets/imgs/fig-15a.jpg" alt="Still from the Post Malone Sunflower music video, part 1">
-  <img src="../assets/imgs/fig-15b.jpg" alt="Still from the Post Malone Sunflower music video, part 2">
-  <img src="../assets/imgs/fig-15c.jpg" alt="Still from the Post Malone Sunflower music video, part 3">
-  <img src="../assets/imgs/fig-15d.jpg" alt="Still from the Post Malone Sunflower music video, part 4">
+  <img src="assets/imgs/fig-15a.jpg" alt="Still from the Post Malone Sunflower music video, part 1">
+  <img src="assets/imgs/fig-15b.jpg" alt="Still from the Post Malone Sunflower music video, part 2">
+  <img src="assets/imgs/fig-15c.jpg" alt="Still from the Post Malone Sunflower music video, part 3">
+  <img src="assets/imgs/fig-15d.jpg" alt="Still from the Post Malone Sunflower music video, part 4">
   <figcaption>Figure 15: Stills from the music video for Post Malone's Sunflower from the Spiderman: Into the Spiderverse soundtrack</figcaption>
 </figure>
 
 My last avenue of research came during rehearsal. As I listened to the tracks that had been created by the sound designer, Nick Hernandez, I remembered the Winamp / iTunes visualizers of the mid-2000s (FIGURE 16). Excited by both the nostalgia, and the prospect of visuals that could dynamically reflect the music being played, I began to explore if it might be possible to utilize some of them live in the design. In the end, I never did directly use any visualizers, but they heavily inspired the choice of content I used for the music sections.
 
 <figure>
-  <img src="../assets/imgs/fig-16.jpg" alt="Screenshot of old Winamp Milkdrop visualizer">
+  <img src="assets/imgs/fig-16.jpg" alt="Screenshot of old Winamp Milkdrop visualizer">
   <figcaption>Figure 16: Screenshot of old Winamp "Milkdrop" visualizer</figcaption>
 </figure>

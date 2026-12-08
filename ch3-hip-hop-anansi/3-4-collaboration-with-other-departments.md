@@ -8,7 +8,7 @@ From the beginning of the design process, I had to work closely with Margarita S
 For our production, the use of speech bubbles as places to expect captions to appear combined with the attempt to make sure that captions appeared in proximity to the performers helped serve as these visual cues to audience members.
 
 <figure>
-  <img src="../assets/imgs/fig-17.jpg" alt="Rendering of the scenic design by Margarita Syrocheva">
+  <img src="assets/imgs/fig-17.jpg" alt="Rendering of the scenic design by Margarita Syrocheva">
   <figcaption>Figure 17: A rendering of the scenic design by Margarita Syrocheva. The numbers are mine, that I initially used to refer to the surfaces. (Eventually I renumbered these)</figcaption>
 </figure>
 
@@ -19,13 +19,13 @@ This ended up being doubly important as when we later got into the space, it bec
 An area where I found myself able to return the favor and assist the scenic design was during the UV scene. In this scene, the kids sneak out of the house and go to the “Sneaker Cemetery”. To create an eerie look, Syrocheva had integrated lines of UV paint all over the floor, and Faulkner, the lighting designer, had incorporated blacklights into the design to make them glow. Parts of this scene are played with very low ambient light, relying mainly on the glowing UV paint to provide shape. In tech, Syrocheva indicated that they wished they were able to line some elements on the wall with UV paint as well, but we were concerned that there would not be enough labor or paint remaining, and Faulkner was concerned they might not be able to hit them with enough UV light, as there were few extra blacklights and the existing ones in the rig were all focused on the floor. I suggested that I could imitate the blacklight paint outlines from the floor of the space around the caption bubbles instead using projection (FIGURE 18). This had the benefit of costing nothing additional, and we would not have to worry about shadows breaking the illusion as the surfaces were high enough out of the way.
 
 <figure>
-  <img src="../assets/imgs/fig-18.jpg" alt="Fake-UV outlines around the caption bubbles, mimicking the UV lines on the floor">
+  <img src="assets/imgs/fig-18.jpg" alt="Fake-UV outlines around the caption bubbles, mimicking the UV lines on the floor">
   <figcaption>Figure 18: Example of the fake-UV outlines around the caption bubbles, mimicking the UV lines on the floor. Photo by Taneen Momeni</figcaption>
 </figure>
 
 Another area of deep collaboration was in the creation of the hallway exhibit. The design team came up with the idea of having a family portrait of Anansi and his kids in the entryway (FIGURE 19), and we wanted to find ways that we could all work on it -in the same way that Anansi’s kids learn to work together to earn the pie. Emil Mendoza (the costume designer) provided the illustration, adapted from his original costume renderings, Syrocheva designed and placed the frame, Faulkner added LED tape into the frame to add a sense of depth, and I provided the animated backdrops via a mini projector that could be tucked into the corner of the ceiling of the hallway, out of the way of audience members’ heads. I also incorporated some slides of text from the script’s preface telling the original story, as a way to help audiences place the show in a wider context -like an experiential version of a program note.
 
 <figure>
-  <img src="../assets/imgs/fig-19.jpg" alt="The finished hallway installation with LED tape">
+  <img src="assets/imgs/fig-19.jpg" alt="The finished hallway installation with LED tape">
   <figcaption>Figure 19: The finished hallway installation in situ, complete with LED tape. Photo by Taneen Momeni</figcaption>
 </figure>

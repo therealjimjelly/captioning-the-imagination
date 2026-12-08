@@ -9,13 +9,13 @@ The production office at TDPS has Undergraduate and Graduate students that prepa
 Coming up short in my attempt to find a one-stop-shop platform or service that could take a scanned pdf and output a file I could use as a base for captioning, I eventually found myself (with the assistance of ChatGPT augmenting my minimal skills in coding python) developing my own custom cross-platform application to achieve this. This app had two main functions -the first of which was to parse a scanned pdf, and output plain digital text by using an open-source Optical Character Recognition (OCR) model to detect and extract characters. In order to do this accurately it was also necessary that first the code checked to see if the scanned document was a double page spread, which it did by looking for a black line roughly in the center of the page (representing the spine of the book) (FIGURE 61). Detecting this line enabled the software to split the pdf pages into individual pages and make sure that each physical page was read correctly in sequence. It also enabled the calculation of an angle of skew of the page (if it had not been placed at right angles on the scanner bed), which could then be compensated for (FIGURE 62) prior to running the OCR model, to improve the accuracy of the output.
 
 <figure>
-  <img src="../assets/imgs/fig-61.jpg" alt="Scanned double page spread with a detectable spine and a significant skew on the right hand page">
+  <img src="assets/imgs/fig-61.jpg" alt="Scanned double page spread with a detectable spine and a significant skew on the right hand page">
   <figcaption>Figure 61: Example of a scanned double page spread with a detectable spine, and a significant skew on the right hand page</figcaption>
 </figure>
 
 <figure>
-  <img src="../assets/imgs/fig-62a.jpg" alt="The same pages after programmatically splitting, de-skewing and contrast adjustment, left page">
-  <img src="../assets/imgs/fig-62b.jpg" alt="The same pages after programmatically splitting, de-skewing and contrast adjustment, right page">
+  <img src="assets/imgs/fig-62a.jpg" alt="The same pages after programmatically splitting, de-skewing and contrast adjustment, left page">
+  <img src="assets/imgs/fig-62b.jpg" alt="The same pages after programmatically splitting, de-skewing and contrast adjustment, right page">
   <figcaption>Figure 62: The same pages after programmatically splitting, de-skewing and contrast adjustment</figcaption>
 </figure>
 
@@ -25,18 +25,18 @@ After classifying the text elements, the app was then programmed to output a spr
 I felt uncomfortable with the inclusion of copyrighted material within the training data (even though any potential distribution of this app would not include the raw data, rather just the trained model, which would therefore not allow an end-user to access it), so I opted to paraphrase many lines, and ask ChatGPT to create a lot of invented examples using the same formats to use as the training data instead of the text that I had lifted from the real scripts, further obscuring the origin. The dataset (FIGURE 64) and resulting model were still very small -both in size, and narrowness of style, which makes the model in its current form hyper-specialized to these particular scripts and unlikely to be useful to the general public unless significantly expanded upon. This is an undertaking that I may take on at some point in the future.
 
 <figure>
-  <img src="../assets/imgs/fig-63.jpg" alt="Example output from the scanner app">
+  <img src="assets/imgs/fig-63.jpg" alt="Example output from the scanner app">
   <figcaption>Figure 63: An example of the output from the scanner app. Not perfect, but requiring minimal cleanup - and still quicker than typing!</figcaption>
 </figure>
 
 <figure>
-  <img src="../assets/imgs/fig-64.jpg" alt="Selection of ChatGPT generated training data for the custom AI model">
+  <img src="assets/imgs/fig-64.jpg" alt="Selection of ChatGPT generated training data for the custom AI model">
   <figcaption>Figure 64: A selection of some of the ChatGPT generated training data for the custom AI model. It really wanted to use names of characters from history or well-known IP, rather than make some up.</figcaption>
 </figure>
 
 <figure>
-  <img src="../assets/imgs/fig-65a.jpg" alt="Screenshot of some of the code and the GUI for the scanner app, 1">
-  <img src="../assets/imgs/fig-65b.jpg" alt="Screenshot of some of the code and the GUI for the scanner app, 2">
+  <img src="assets/imgs/fig-65a.jpg" alt="Screenshot of some of the code and the GUI for the scanner app, 1">
+  <img src="assets/imgs/fig-65b.jpg" alt="Screenshot of some of the code and the GUI for the scanner app, 2">
   <figcaption>Figure 65: Screenshot of some of the code and the GUI for the scanner app.</figcaption>
 </figure>
 
@@ -45,7 +45,7 @@ I felt uncomfortable with the inclusion of copyrighted material within the train
 To manage the storing, display and appearance of the captions, I decided to adapt an approach I have used for previous creative captioning projects that I have worked on -where a single spreadsheet contains all the information needed as pure text (FIGURE 66). This spreadsheet would have a column for the character name, a column for the line style, and a column for the line itself. Each row would represent a new caption.
 
 <figure>
-  <img src="../assets/imgs/fig-66.jpg" alt="Version 1 of the Excel spreadsheet">
+  <img src="assets/imgs/fig-66.jpg" alt="Version 1 of the Excel spreadsheet">
   <figcaption>Figure 66: Version 1 of the Excel Spreadsheet</figcaption>
 </figure>
 
@@ -54,7 +54,7 @@ Isadora does not natively support spreadsheet files, be that Excel or Numbers -s
 This workflow saved hours - perhaps even days - of time that would have been spent rendering individual lines as image or video files, and meant that changes could be made easily all the way through tech. It also required significantly fewer assets to manage. In the end, there were almost 900 individual lines of dialogue which, should they have been image or video files, would have been incredibly difficult to keep track of, and would have taken significant time and effort to sort through to find and replace as and when updates and edits were needed. It also meant that only one file needed to be swapped out for our understudy performance, where some references to the gender of one character (played by a female-identifying overstudy and male-identifying understudy) in in the script meant that we needed a different caption file depending on which actor was performing.
 
 <figure>
-  <img src="../assets/imgs/fig-67.jpg" alt="The resulting .tsv file">
+  <img src="assets/imgs/fig-67.jpg" alt="The resulting .tsv file">
   <figcaption>Figure 67: The resulting .tsv file</figcaption>
 </figure>
 
@@ -75,12 +75,12 @@ Lastly, I realized that there were multiple times I needed all the kids to speak
 While having this functionality meant we could make essential changes to the physical layout of the captions, allowing them to be in proximity to their characters wherever they were on stage, it did slow us down significantly as we had to be able to remember which order of children the program would map the surfaces in. I wrote a cheat-sheet (FIGURE 68) with the surface labels numbered, and the order of the children, which helped mitigate this.
 
 <figure>
-  <img src="../assets/imgs/fig-68.jpg" alt="Cheat sheet for remembering surface numbering and the order of the characters">
+  <img src="assets/imgs/fig-68.jpg" alt="Cheat sheet for remembering surface numbering and the order of the characters">
   <figcaption>Figure 68: Cheat sheet for remembering surface numbering and the order of the characters in sections where the kids speak simultaneously</figcaption>
 </figure>
 
 <figure>
-  <img src="../assets/imgs/fig-69.jpg" alt="Design Notes page of the Media Bible">
+  <img src="assets/imgs/fig-69.jpg" alt="Design Notes page of the Media Bible">
   <figcaption>Figure 69: Design Notes page of the Media Bible, where Talbot and I could keep track of upcoming tasks.</figcaption>
 </figure>
 
@@ -91,17 +91,17 @@ In addition to the typefaces themselves and the use of multiple surfaces across 
 Concerned that I might be setting myself an open-ended challenge (I didn’t want to find myself in a place where I was building bespoke effects on a per-line basis) I set out to instead create a palette of effects that I could draw from and even combine if wanted. These effects would be controlled from the spreadsheet much like size and surface, by typing the assigned keyword/s into the effect column. On the Isadora end, I was concerned about the processor impact that having all these effects could create. In order to make these effects cumulative so several could occur at once, I wouldn’t be able to simply switch which effect the text was being routed through. Instead, I had to chain them together (FIGURE 70) into one singular route and build logic to switch off any that were not in use. Turning an effect down to zero intensity could still create phantom processor drain, so being able to fully bypass and disable unused effects was vital. In order to create these effects in an acceptably performant manner, I found myself usually relying on 3rd party code instead of Isadora’s built in tools. Many of the effects. For example, a VHS-style glitch effect (which ultimately was cut, but was originally used for Two-Turns’ sampled lines) would have required the use of several effects in Isadora combined together. Others had single-node options, but were significantly less performant than third-party alternatives. For these third-party effects, I utilized open-source code from a website called shadertoy.com, which is a repository of video shaders (effects and fully live-generated visuals) written in GLSL code (FIGURE 71), which runs incredibly fast on Mac Graphics Processing Units, and made sure that the rest of the show did not slow down, or start stuttering.
 
 <figure>
-  <img src="../assets/imgs/fig-70.jpg" alt="The effect chain in Isadora">
+  <img src="assets/imgs/fig-70.jpg" alt="The effect chain in Isadora">
   <figcaption>Figure 70: The effect chain in Isadora.</figcaption>
 </figure>
 
 <figure>
-  <img src="../assets/imgs/fig-71.jpg" alt="GLSL code from Shadertoy.com in use for the wiggle effect">
+  <img src="assets/imgs/fig-71.jpg" alt="GLSL code from Shadertoy.com in use for the wiggle effect">
   <figcaption>Figure 71: GLSL code from Shadertoy.com in use for the "wiggle" effect.</figcaption>
 </figure>
 
 <figure>
-  <img src="../assets/imgs/fig-72.jpg" alt="Production photo demonstrating the wiggle effect as Anansi laughs">
+  <img src="assets/imgs/fig-72.jpg" alt="Production photo demonstrating the wiggle effect as Anansi laughs">
   <figcaption>Figure 72: Production photo by Emily Pan, demonstrating the "wiggle" effect as Anansi laughs.</figcaption>
 </figure>
 
@@ -114,7 +114,7 @@ I was also aware that it was likely that we would need the ability to jump to sp
 Towards the end of tech, I realized that we also needed the ability to cue up a caption of potentially unknown line number “in blind” -i.e. without skipping through them in a way that is visible to the audience. To achieve this, I adapted the “jump” function with the addition of plus and minus buttons that increased or decreased the line number (from the current caption index) in the jump field, ready to be fired (FIGURE 73). Without features like these for the caption operator, it is possible for the captions to get out of sync with the performers should lines be skipped -and from previous experience, I know that it can be quite difficult to orient oneself to get back in sync. They also ensure that this re-syncing process is hidden from the audience, which is vital to the professional appearance of the production, and for maintaining the trust of the patrons watching who rely on the captions to be accurate.
 
 <figure>
-  <img src="../assets/imgs/fig-73.jpg" alt="Screenshot of the operator view">
+  <img src="assets/imgs/fig-73.jpg" alt="Screenshot of the operator view">
   <figcaption>Figure 73: Screenshot of the operator view</figcaption>
 </figure>
 
@@ -123,7 +123,7 @@ The User Interface for the operation of the captions themselves was only one ele
 Towards this aim, I utilized a technique I had developed over the last few shows at UMD, by using a built-in Mac application called “Automator” (FIGURE 74), which allowed me to create a single button on the desktop of the computer that would in sequence open the applications needed to control the projectors, power them all on, and open the correct Isadora file. Once the Isadora file had opened, the projectors displayed a mapping grid, and text saying “[CAPTION]” into the center of every surface, for the operator to be able to quickly visually ascertain that the mapping and routing were correct, and that no projectors were offline, or had been knocked from their correct focus. This view also enabled the operator to get feedback that the audio feed needed for the reactive effects was live and being ingested correctly by the computer. Once the operator was happy that everything looked correct, they had a single, simple button to press entitled “Looks good! Start the show!” which moved the video into the preshow cue, and reset the captions to the first line.
 
 <figure>
-  <img src="../assets/imgs/fig-74.jpg" alt="Screenshot of the Automator sequence">
+  <img src="assets/imgs/fig-74.jpg" alt="Screenshot of the Automator sequence">
   <figcaption>Figure 74: Screenshot of the Automator sequence.</figcaption>
 </figure>
 
@@ -132,11 +132,11 @@ We discovered a frustrating bug during tech where one of the projectors would ha
 From previous experience operating captions for shows, I knew that my operator would have very limited capacity to take cues in addition to following the dialogue, as it would have required them to split their focus. As such, I decided quite early on that I would have all video cues that weren't captions triggered via show control, so that my operator did not have to think about them at all. Between myself, the stage manager and the sound designer, we decided that this show control should be fired from the QLab, rather than from lighting. There were two main thoughts behind this reasoning, the first of which being that most cues were tied temporarily or thematically to sound cues anyway -I had a video cue planned almost every time there was a sound effect. Secondly, that using QLab 5’s collaboration mode, my assistant and I would be able to remotely edit the QLab file and insert the OSC cues that we needed without having to wait until the lighting desk was free, or have someone else program them for us -and saved a massive amount of additional back-and-forth communication to work out placement, when we could instead look ourselves to see what each cue did and when it went. Using OSC in this way meant it was vital to keep track of not just my own cue numbers, but also those of the sound cues that we were tacking on to, so I added an additional column to the cue list to note these.
 
 <figure>
-  <img src="../assets/imgs/fig-75.jpg" alt="The operator's physical view">
+  <img src="assets/imgs/fig-75.jpg" alt="The operator's physical view">
   <figcaption>Figure 75: The operator's physical view.</figcaption>
 </figure>
 
 <figure>
-  <img src="../assets/imgs/fig-76.jpg" alt="Cue List page of the Media Bible">
+  <img src="assets/imgs/fig-76.jpg" alt="Cue List page of the Media Bible">
   <figcaption>Figure 76: Cue List page of the Media Bible, to track cue numbers and what sound cue number they should be triggered by.</figcaption>
 </figure>

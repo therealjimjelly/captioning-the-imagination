@@ -33,8 +33,8 @@ Respondents universally felt that the creative elements of the captions (such as
 I received specific feedback that the typefaces for Anansi and Two-Turn were less legible than they should be. Dr Bradbury noted that the very high contrast texture in Anansi’s font and the lack of internal negative space in Two-Turn’s font (FIGURE 83) made them hard to make out at times.
 
 <figure>
-  <img src="../assets/imgs/fig-83a.jpg" alt="Comparing the letterform 'a' in Anansi's typeface">
-  <img src="../assets/imgs/fig-83b.jpg" alt="Comparing the letterform 'a' in Two-Turn's typeface">
+  <img src="assets/imgs/fig-83a.jpg" alt="Comparing the letterform 'a' in Anansi's typeface">
+  <img src="assets/imgs/fig-83b.jpg" alt="Comparing the letterform 'a' in Two-Turn's typeface">
   <figcaption>Figure 83: Comparing "a" letter-forms in Anansi and Two-Turn's typefaces</figcaption>
 </figure>
 
