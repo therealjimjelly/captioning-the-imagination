@@ -1,0 +1,7 @@
+# 1.5 — Methodology
+
+To ensure I got a range of d/Deaf feedback, I enlisted 6 participants to take part in a study. Firstly, they would take part in an online pre-study questionnaire to identify demographic information and establish any preconceived notions or expectations that the participants had. After watching the performance of Hip Hop Anansi, participants would then complete a second questionnaire with a mix of qualitative and quantitative questions that would enable them to reflect and give feedback on their experiences. This focus group was recruited via email and social media from Dr Bradbury’s existing network and were offered $100 participant incentives. 
+
+It was important to me that this project must not be reliant on the free labor of a marginalized group. I was also interested in the opinions of other d/Deaf people that happened to come and see Hip Hop Anansi, so I created an additional questionnaire that was advertised in the program for the show, and on a poster outside the venue which audience members could complete if they were interested in doing so.
+
+This questionnaire was open to hearing patrons as well because I was also interested to understand how they reacted to Creative Captioning as they would also be experiencing it as part of the play. While by no means the main focus, their perspective would be useful in discovering any potential Curb-Cut Effects that may present themselves.

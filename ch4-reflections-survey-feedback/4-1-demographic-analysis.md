@@ -1,0 +1,5 @@
+# Section 4.1 — Demographic Analysis
+
+Before I move on to the meat of the study, it is worth taking a look at the demographic information of those who took part, as it may have an impact on the applicability of the findings for other groups. I want to make sure that I am identifying and accounting for any biases that might be present in the data when drawing conclusions from it.
+
+In the focus group, we had a relatively even spread of ages, with the participants between the ages of 18 and 64. d/Deaf responders to the general audience questionnaire after Hip Hop Anansi expanded this age range to the 75 and over category. All told, we had d/Deaf responders in every age group except 25-34. Likewise, while the focus group had no male-identifying participants, our 4 d/Deaf general audience responders were predominantly male, and identified with two of the ethnic background categories that were not represented in the focus group sample. Although it only added a small handful of new responders, the use of this general audience survey has increased the diversity and representation within the d/Deaf population of the study overall.

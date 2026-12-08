@@ -1,0 +1,56 @@
+# 3.8 — Equipment
+
+## Drafting & Lens Choice
+
+To ensure the clarity and legibility of the captions, I had to account for both brightness and resolution of the projectors I was to use. I opted to create 2 “systems” of projectors. The first of these systems comprised two projectors with wide lenses focused on a half of a stage each, providing the coverage for the non-caption elements, such as the motion backgrounds, and the roach. These projectors were positioned to hit the walls of the set, the turntable and the basketball hoop which were not to be used for captioning. The second was a series of 3 projectors that were fitted with much narrower lenses and focused specifically on 1-2 caption surfaces each. To maximize pixel density, creating a sharper image and giving each caption surface a higher effective resolution, I used closer, longer-throw lenses, which also helped make sure that less of the projectors’ light output was wasted across an unused area. Starting with the drafting from the lighting designer, I used Joshua Benghiat’s ProjectorViz plugin for Vectorworks (FIGURE 77-78) to model the position of each of the projectors in 3D, and previsualize their output onto the set, so that I could get a clear idea of where they would be most useful and what lenses I needed to spec them with.
+
+
+This rendering from the ProjectorViz software would also serve as an incredibly useful reference during focus for me to remind myself a) what my intended coverage for each projector had been and b) what that would look like in the real world so I could confirm I had the coverage I needed.
+
+
+During tech, I found myself having to fight much more with getting clear lines of sight from the projectors to the caption surfaces on Stage Left than anticipated, as much more of the show was being blocked to take place on the steps in front of that surface, and the height of the actors obscured the caption bubble. As a result, I found myself having to turn the basketball hoop into a surface for captioning as the closest usable surface to the turntable. Unfortunately, as I had not planned on using this surface in that way, the coverage I had over it was only from one of the wider, non-caption projectors, resulting in a pixelated, low resolution and dim caption, which significantly hampered the readability. I asked the tech shop to add a 6th projector to the rig, and worked with them to find the easiest and cleanest place for them to rig it with minimal effort, but still get the shot I need. This projector position ended up being in the back house left corner, almost as far across the space as it was possible to get from the hoop surface. In order to keep the image narrowed in on just the hoop, to ensure the brightness and sharpness, my calculations indicated we would need a lens around the 7:1 ratio -far narrower than anything I had used before.
+
+<figure>
+  <img src="../assets/imgs/fig-77.jpg" alt="Drafting plan and section views">
+  <figcaption>Figure 77: Drafting plan and section views.</figcaption>
+</figure>
+
+<figure>
+  <img src="../assets/imgs/fig-78.jpg" alt="Drafting beam calculations including renderings from the ProjectionViz plugin">
+  <figcaption>Figure 78: Drafting beam calculations, including the renderings provided by the ProjectionViz plugin.</figcaption>
+</figure>
+
+## Focus
+
+Focus for this production ended up being a slightly unusual process due to a confluence of factors. There was a desire from the stage team to install the seating bank early in the load-in process, which would result in my front of house projectors needing to be focused using a ladder on the audience risers as we would not be able to get a genie lift underneath them. As these projectors were rigged in cages with aircraft cable on four points, this was going to be physically quite difficult, as adjusting the height for these meant being able to take the entire weight of the projector in one’s hands to provide slack while simultaneously adjusting the length of the cables. Zachary Rupp, the projections coordinator for the venue, asked if I would be willing to “pre-focus” these projectors before the seats went in, a few days before our official focus session was scheduled for, and I agreed.
+
+Calling this pre-focus proved a new challenge for me, as the main elements of the set that these projectors were to be focused to had not yet been installed, so I was going to have to rely on informed guesswork to make sure the projectors were pointing in the right direction. Luckily, I had specced these projectors with wiggle-room for zoom, to allow me to adjust after the fact -and they had a lens shift function that meant we would be able to later make adjustments within that tolerance. I made sure to set the lens shift to the middle of the range both horizontally and vertically then pre-focus the projector purely through physically pointing it (by adjusting the heights of all 4 aircraft cables in relation to each other), so that we would maximize the leeway we were creating for ourselves later on when the set pieces were actually put up in the space.
+
+Trying to identify whether the projector was hitting where we thought the set pieces would be was another challenge -and one that we solved with the use of a big stick that we found backstage. (FIGURE
+79) With the projectors on and in a test pattern mode, I was able to walk around and use the stick to ascertain the height and width the projection was hitting at the points in the space that the set would be, and confirm I had the coverage I needed. When we were able to do our full scheduled focus with the set a few days later, I was heartened to discover that our estimation had worked out, and that the projectors were covering as much of the set as we needed them too -even without having to rely on much lens shift. The other 3 projectors (at the time -the extra one for the hoop came much later) were able to wait to be focused until the official session as they were accessible using the lift.
+
+<figure>
+  <img src="../assets/imgs/fig-79.jpg" alt="Using the stick to focus">
+  <figcaption>Figure 79: Using the stick to focus</figcaption>
+</figure>
+
+One unfortunate thing we discovered during our focus session, once the set was fully installed, was that due to the angle and position of my front of house projectors, two big shadows in the projection were being cast on the large wall element behind the turntable. (FIGURE 80) The ProjectorViz plugin did not show this shadow in the previsualization, but I had anticipated it would probably be there. I hadn’t, however, anticipated quite how prominent it would be. Neither shadow from each projector overlapped, which would theoretically mean that I could have mitigated each shadow somewhat by filling in the gap from the other projector’s image. In reality, this was unlikely to look good or be worth the time it would take due to it relying on some incredibly precise curved mapping. Likewise, the source direction for the light that was filling the shadow and the light from the surrounding image would be different. This meant that from different viewing angles there would be a great variance in the brightness of each part of the image. Since I had anticipated this possibility, I had not really planned any significant content for this surface, and I realized that it wasn’t a particularly useful surface from an audience sightline perspective, as almost half of it (although a different half depending where you were seated) was physically blocked from view by the turntable for most of the audience. I was therefore happy to just commit to not using it full stop. After Faculty Run, as a team we noted that the wall looked a bit bare and blank without much in the way of media content or lighting texture on it, so Syrocheva decided to paint a giant spider (specifically, Anansi from the animated cartoon of the story) in the same UV paint as the floor. While the large shadow made it difficult to place media content on that surface for the show itself, it did become incredibly useful for easing the process for the scenic art department. I was able to project the spider image that they were then able to trace -albeit filling in the gaps in the image from the shadow themselves. (FIGURE 81)
+
+<figure>
+  <img src="../assets/imgs/fig-80.jpg" alt="Unfortunate shadow on the back surface">
+  <figcaption>Figure 80: Oops! The unfortunate shadow on the back surface</figcaption>
+</figure>
+
+<figure>
+  <img src="../assets/imgs/fig-81.jpg" alt="Fred Via, Scenic Artist, tracing the spider image from the projection">
+  <figcaption>Figure 81: Fred Via, Scenic Artist, tracing the spider image from the projection</figcaption>
+</figure>
+
+## Dowsers
+
+During design meetings, I brought up the potential issue that as we had 3 projectors close to, and focused relatively narrowly onto the set, we might see some quite obvious projector black (that is the light that gets emitted even when it is not projecting an image -something that it is generally undesirable to see) in particularly dark sections. I was particularly concerned about this in the blacklight scene, so we decided to test a projector during one of the test sessions that Faulker held in the venue -and sure enough, the blank square of the projector’s output was very visible. I wasn’t able to simply electronically shutter the projectors for this scene (which would be my usual solution to this concern), as we might still need captions if dialogue happened in this low light section, so instead I came up with the idea of co-opting some of the old DMX projector dowsers we had lying around. These devices, controlled by the lighting desk, simply move a flag of black metal in front of the lens to block all light output and had become largely defunct due to our new stock of projectors having built in electronic shutters that could be controlled remotely. I suggested we swap out the solid black flags for DIY ones made of a neutral density (ND) filter (a type of lighting gel that cuts light output down, while keeping the same color), as this would dim the projector enough to hide the projector black square, but keep the caption visible. The caption would be darker, but we could afford to lose some brightness as these would only be used in sections of near-blackout, so the caption would not need to be as bright to counter the stage lights. This solution was agreed upon by all parties and Rupp built and installed these adapted dowsers (FIGURE 82) in front of all 3 of the caption projectors. In the end, we did not end up actually using them at any point. Ironically the one projector that I could have done with it on (the added 6th projector for the basketball hoop -which was so narrow and bright that the projector black was visible even in only slightly dim section) was added so late that it was never given one. This was not a problem however, as I found it too bright in comparison to the other projectors throughout the show, so rather than use ND, I changed the lamp mode of that projector to permanently run at a significantly lower brightness.
+
+<figure>
+  <img src="../assets/imgs/fig-82.jpg" alt="One of the projector Neutral Density dowser flags">
+  <figcaption>Figure 82: One of the projector Neutral Density dowser flags</figcaption>
+</figure>

@@ -1,0 +1,7 @@
+# 1.4 — On the Need for d/Deaf Audience Feedback
+
+I am a hearing person. Although I have experience working with and creating work with d/Deaf audiences, which informs the choices I make through this project, I have no personal, lived experience of Deafness. It is necessary to have input from people that do. After all, you cannot make work for someone else’s benefit without checking that it is actually working for them.
+
+I am grateful to have had the support and feedback from Deaf researcher and co-chair of my committee Dr Jill Bradbury -who was able to advise through the process and guide my choices. However, much like Deafness itself is a spectrum, d/Deaf people are not a monolith. Opinions and preferences around access interventions vary depending on a wide range of factors such as the particular nature of one’s hearing loss, their politics, and just what they are used to.
+
+In order to make work that is accessible to the widest range of d/Deaf people possible, it is similarly necessary to gather feedback from a similar range. I have done what I was able to based on the resources I had to achieve this goal, but acknowledge that there is significant need for much larger-scale research into d/Deaf preferences around captioning for live events. While I am able to evaluate the success of many elements of the systems and design that I outline in this paper, I leave the final judgement to the d/Deaf audience members who have participated in this study.
